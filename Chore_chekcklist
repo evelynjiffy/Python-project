@@ -1,0 +1,26 @@
+chores=["Make the bed", "Feed the pet", "Take out the trash", "Wash Dishes"]
+
+done=0
+print(f"You have{len(chores)} chores\n")
+
+for chore in chores:
+    while input(f"Finished '{chore}'? (yes/no):")!= "yes":
+        print("Finish it first")
+    done+= 1
+    print("Remaining:", len(chores)-done, "\n")
+
+print("All chores complete!")
+
+count=0
+while True:
+   print("Infinite Loop example:")
+
+   count+= 1
+   if count==3:
+       break
+
+print("\nSummary")
+print("Assigned:", len(chores))
+print("Completed:", done)
+print("Remaining:",len(chores) - done )
+    
